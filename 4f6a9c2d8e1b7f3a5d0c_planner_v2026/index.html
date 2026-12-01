@@ -110,12 +110,12 @@
 
     </main>
     
-      <!-- NOVEMBER GOALS -->
+      <!-- December GOALS -->
     
     <aside class="goals-card">
     
       <div class="goals-title-row">
-        <h2 class="goals-title">November Goals</h2>
+        <h2 class="goals-title">December Goals</h2>
         <span class="goals-year">2026</span>
       </div>
     
@@ -135,7 +135,7 @@
       <div id="goalsList"></div>
     
       <div class="goals-complete" id="goalsComplete">
-        🎉 November goals complete!
+        🎉 December goals complete!
       </div>
     
     </aside>
@@ -183,12 +183,11 @@
     let undoTimeout = null;
 
     /*
-      =========================
-      NOVEMBER 2026 GOALS
-      =========================
+    DECEMBER 2026 GOALS
+    =========================
     */
-    
-    const novemberGoals = [
+
+    const decemberGoals = [
       {
         id: "nother-ready",
         text: "Get #NotHer READY for its planned early 2027 shoot",
@@ -196,53 +195,34 @@
       },
       {
         id: "struggles-team",
-        text: "ATTACH a director and producer to Struggles of Others",
+        text: "Secure meaningful director and producer interest for The Struggles of Others",
         category: "Filmmaking"
       },
       {
-        id: "pickup-guy-script",
-        text: "Begin WRITING the Pickup Guy screenplay",
-        category: "Development"
+        id: "therapy-session",
+        text: "Complete production of Therapy Session",
+        category: "Filmmaking"
       },
       {
-        id: "linkedin-activity",
-        text: "Increase LinkedIn activity on both my personal profile and the Majcherczyk Digital company page",
+        id: "md-presence",
+        text: "Build Majcherczyk Digital's industry presence and connections",
         category: "Publicity"
       },
       {
-        id: "nfts-placement",
-        text: "ATTEND and COMPLETE the NFTS placement",
+        id: "paid-creative-work",
+        text: "Progress towards securing paid creative/VFX work and developing my career",
         category: "Career"
       },
       {
-        id: "driving",
-        text: "START learning to drive",
-        category: "Personal"
-      },
-      {
-        id: "friendships",
-        text: "Build genuine friendships, both online and in person",
-        category: "Personal"
-      },
-      {
-        id: "sessions-ep",
-        text: "FINISH and RELEASE the Sessions EP",
-        category: "Music"
-      },
-      {
-        id: "solo-tube",
-        text: "Take the London Underground somewhere independently",
-        category: "Independence"
-      },
-      {
-        id: "digital-declutter",
-        text: "Continue simplifying and decluttering my digital life",
+        id: "digital-organisation",
+        text: "Finish the year with a clean, organised digital workspace and clear priorities for 2027",
         category: "Personal"
       }
     ];
+
     
     let completedGoals =
-      JSON.parse(localStorage.getItem("novemberGoals2026")) || {};
+      JSON.parse(localStorage.getItem("decemberGoals2026")) || {};
 
     /*
       =========================
@@ -366,23 +346,23 @@
 
     /*
       =========================
-      NOVEMBER GOAL PROGRESS
+      DECEMBER GOAL PROGRESS
       =========================
     */
 
     function saveGoals() {
       localStorage.setItem(
-        "novemberGoals2026",
+        "decemberGoals2026",
         JSON.stringify(completedGoals)
       );
     }
 
     function updateGoalsProgress() {
 
-      const total = novemberGoals.length;
+      const total = decemberGoals.length;
 
       const completed =
-        novemberGoals.filter(goal =>
+        decemberGoals.filter(goal =>
           completedGoals[goal.id]
         ).length;
 
@@ -405,7 +385,7 @@
 
       goalsList.innerHTML = "";
 
-      novemberGoals.forEach(goal => {
+      decemberGoals.forEach(goal => {
 
         const goalElement =
           document.createElement("div");
